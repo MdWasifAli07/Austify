@@ -121,5 +121,9 @@ aust-hivenet/
 │   └── ...
 └── README.md            # Project documentation
 ```
-## 👥 Team | Name | ID | GitHub / Portfolio | |----------------------|--------------|---------------------| | Md. Wasif Ali | 20220204054 | [GitHub](https://github.com/MdWasifAli07) | | Hasibuzzaman Khan Rafi | 20220204055 | [GitHub](https://github.com/Rafi007mr) | | Ma-Huan Sheikh Meem | 20220204070 | [GitHub](https://github.com/member3) | | Hridoy Pranto | 20220204059 | [GitHub](https://github.com/Hridoy992) |
-
+## 👥 Team | Name | ID | GitHub / Portfolio | 
+| Name                 | ID           | GitHub / Portfolio |
+|----------------------|--------------|---------------------|
+| Md. Wasif Ali       | 20220204054  | [GitHub](https://github.com/MdWasifAli07) |
+| Hasibuzzaman Khan Rafi  | 20220204055 | [GitHub](https://github.com/Rafi007mr) |
+| Hridoy Pranto | 20220204059  | [GitHub](https://github.com/Hridoy992) |
