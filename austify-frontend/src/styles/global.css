@@ -1,0 +1,55 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body,#root{height:100%}
+body{font-family:var(--font-sans);color:#e6edf3;background:var(--bg)}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--container);margin:0 auto;padding:0 16px}
+.section{padding:64px 0}
+
+/* Type scale (slightly bigger for bold, colourful design) */
+h1{font-size:44px;line-height:1.15;font-weight:800;letter-spacing:.2px}
+h2{font-size:30px;font-weight:800}
+h3{font-size:18px;font-weight:700}
+p{font-size:16px;line-height:1.7;color:#c3cfdb}
+
+.card{
+  background:linear-gradient(180deg,#0f1722 0%, #0c131c 100%);
+  border:1px solid var(--color-border);
+  border-radius:var(--radius-xl);
+  box-shadow:var(--shadow-soft);
+  padding:20px;
+}
+
+/* Inputs / Buttons */
+.input{
+  width:100%;padding:12px 14px;border-radius:var(--radius-md);
+  border:1px solid #203044; background:#0f1823; color:#e6edf3;
+  outline:none; transition:.2s border-color, .2s box-shadow;
+}
+.input:focus{border-color:var(--accent-teal); box-shadow:var(--shadow-glow)}
+
+.btn{
+  display:inline-block;padding:10px 16px;border-radius:var(--radius-md);
+  background:#0f1823;border:1px solid #243447;color:#dbe8f2;font-weight:700;
+  cursor:pointer; transition:transform .15s ease, box-shadow .15s ease, background .2s ease;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{
+  background:linear-gradient(135deg,var(--color-primary) 0%, var(--accent-emerald) 100%);
+  border-color:transparent; color:white; box-shadow:0 12px 24px rgba(16,185,129,.22);
+}
+.btn-primary:hover{filter:saturate(1.05) brightness(1.05)}
+
+.badge{
+  display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;
+  border:1px solid #244; color:#bcd3dd; background:#0f1823;
+}
+
+/* Tables */
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{border-bottom:1px solid #172435;padding:12px 8px;font-size:14px;color:#cfe0ea}
+.table th{color:#9fb2c4;font-weight:600}
+
+/* Responsive */
+@media (max-width:768px){ h1{font-size:30px} }
+

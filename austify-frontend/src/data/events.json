@@ -1,0 +1,45 @@
+[
+  {
+    "id": "evt-1",
+    "title": "Campus Career Fair",
+    "date": "October 26, 2024",
+    "time": "10:00 AM - 4:00 PM",
+    "location": "Main Hall",
+    "organizer": "Career Services",
+    "category": "Career",
+    "poster": "/assets/images/career-fair.jpg",
+    "description": "Meet recruiters, explore internships, and network with industry professionals.",
+    "agenda": ["Opening — 10:00 AM", "Booths & Networking — 10:30 AM", "Panel Talk — 1:00 PM", "Closing — 4:00 PM"]
+  },
+  {
+    "id": "evt-2",
+    "title": "Tech Talk: AI in Education",
+    "date": "November 15, 2024",
+    "time": "6:00 PM - 8:00 PM",
+    "location": "Auditorium A",
+    "organizer": "Computer Science Club",
+    "category": "Tech",
+    "poster": "/assets/images/ai-education.jpg",
+    "description": "Discover how AI is transforming learning and assessment in higher education."
+  },
+  {
+    "id": "evt-3",
+    "title": "Student Art Exhibition",
+    "date": "December 5, 2024",
+    "time": "12:00 PM - 6:00 PM",
+    "location": "Art Gallery",
+    "organizer": "Art Society",
+    "category": "Cultural",
+    "poster": "/assets/images/art-exhibit.jpg"
+  },
+  {
+    "id": "evt-4",
+    "title": "Music Festival",
+    "date": "April 20, 2025",
+    "time": "2:00 PM - 10:00 PM",
+    "location": "Open Ground",
+    "organizer": "Student Union",
+    "category": "Music",
+    "poster": "/assets/images/music-fest.jpg"
+  }
+]

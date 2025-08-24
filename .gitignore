@@ -1,0 +1,8 @@
+
+austify-frontend/node_modules/
+austify-frontend/dist/
+austify-frontend/build/
+austify-frontend/.vite
+austify-frontend/.env
+austify-frontend/.env.*
+*.log

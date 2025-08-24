@@ -1,0 +1,16 @@
+.header{
+  position:sticky;top:0;z-index:40;
+  background:rgba(8,13,20,.75); backdrop-filter: blur(10px);
+  border-bottom:1px solid #142034;
+}
+.nav{height:64px;display:flex;align-items:center;justify-content:space-between}
+.nav-left,.nav-right{display:flex;align-items:center;gap:16px}
+.brand{font-weight:900;font-size:22px;color:#e9f5ff}
+.nav a{padding:8px 10px;border-radius:10px;color:#cfe0ea}
+.nav a:hover{background:#0f1823}
+
+.main{min-height:calc(100vh - 64px - 84px);background:var(--bg-hero)}
+.footer{
+  border-top:1px solid #142034;padding:24px 0;color:#9ab0c2;background:rgba(8,13,20,.6);
+  backdrop-filter: blur(6px);
+}
